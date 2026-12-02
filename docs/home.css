@@ -137,6 +137,9 @@ details li { margin-bottom: 10px; }
 details li strong { color: var(--ink); }
 #hoi-dap h2 { margin-bottom: 32px; }
 
+.support { display: flex; align-items: center; gap: 40px; flex-wrap: wrap; }
+.support img { border-radius: 12px; background: #fff; box-shadow: 0 0 0 1px var(--line), 0 8px 24px rgb(20 23 42 / 0.1); height: auto; max-width: 100%; }
+.support .section-lead { margin-bottom: 0; }
 .foot { padding: 28px 0 48px; color: var(--muted); font-size: 15px; border-top: 1px solid var(--line); }
 .foot-row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
 .foot a { color: var(--muted); }
